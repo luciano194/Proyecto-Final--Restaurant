@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant-Elegant</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .menu{
+      width: 50%;
+    }
+    #menu1{
+      color: red;
+    }
+    #menu2{
+      color: blue;
+    }
+    #menu3{
+      color: pink;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Restaurant-Elegants</h1>
+    <img 
+    id="header-img"
+    src="https://cdn.displate.com/artwork/270x380/2025-10-12/500ea095-3cd7-48a2-8a70-004e80264edf.jpg"
+    alt="Restaurant">
+  </header>
+  <nav>
+    <a href=#menu>Menu</a>
+    <a href=#formulario-de-pedido>Formulario de Pedido</a>
+  </nav>
+  <br>
+  <main>
+    <!--SECCION 1-->
+    <section id="menu">
+      <h2>Menu</h2>
+      <!--ARTICLE 1-->
+      <article class="menu" >
+        <h3 id="menu1"><u>Menu Especial San Valentin!</u></h3>
+        <img src="https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2023/04/sweets-paradise-oshi-no-ko-cafe-menu-1.jpg"
+         alt="Menu del dia de hoy"
+         width="250">
+         <p>Un menú romántico inspirado en el anime, con platos elegantes y postres temáticos diseñados para compartir en San Valentín.
+           Cada detalle busca crear una experiencia mágica que recuerde a las historias de amor más memorables del anime.<br>
+            <i>Precio $50 USD</i></p>
+      </article>
+
+      <br><br>
+
+      <!--ARTICLE 2-->
+      <article class="menu">
+        <h3 id="menu2"><u>Menu Especial Halloween!</u></h3>
+        <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/halloween-dinner-menu-design-template-44ef8054fde859b1f628c291e82fa252_screen.jpg?ts=1637047711"
+        alt="Especial Halowen"
+        width="250">
+        <p>Nuestro menú de Halloween está inspirado en el mundo del anime, combinando platos japoneses con una temática misteriosa y divertida.
+           Desde ramen fantasma hasta postres encantados, cada receta está diseñada para ofrecer una experiencia única llena de sabor y espíritu Halloween. 🎃👻<br>
+           <i>Precio $75 USD</i></p>
+      </article>
+
+      <br><br>
+
+      <!--ARTICLE 3-->
+      <article class="menu">
+        <h3 id="menu3"><u>Menu Especial Navidad!</u></h3>
+        <img src="https://img.pikbest.com/origin/06/91/65/05ipIkbEsTQ5I.jpg!bw700"
+        alt="Especial Navidad"
+        width="250">
+        <p>Nuestro menú navideño inspirado en el anime combina sabores tradicionales con un toque mágico de las fiestas.
+           Disfruta de platos especiales, postres festivos y bebidas calientes diseñadas para compartir momentos inolvidables junto a tus seres queridos. 🎄✨<br>
+           <i>Precio $100 USD</i></p>
+      </article>
+      <br><br>
+    </section>
+
+    <!--SECCION 2-->
+    <section id="formulario-de-pedido">
+      <h2>Realice su pedido</h2>
+        <form>
+          <label for="pizza">Pizza:</label>
+          <input type="number" min="0"  name="pizza" id="pizza">
+
+          <label for="cafe">Cafe:</label>
+          <input type="number" min="0" name="cafe" id="cafe">
+
+          <label for="omurice">Omurice:</label>
+          <input type="number" min="0" name="omurice" id="omurice">
+          
+          <br><br>
+          
+          <!-- ACOMPAÑAMIENTOS -->
+          <label><b>Acompañamientos</b></label>
+          <br>
+          <label for="salsa">Salsa</label>
+          <input type="checkbox" id="salsa" name="acompañamiento" value="salsa">
+
+          <br>
+          <label for="queso">Queso</label>
+          <input type="checkbox" id="queso"  name="acompañamiento" value="queso">
+
+          <br>
+          <label for="papas-fritas">Papas Fritas</label>
+          <input type="checkbox" id="papas-fritas"  name="acompañamiento" value="papas-fritas">
+
+          <br><br>
+
+          <!-- COMPLEMENTOS -->
+          <label><b>Complementos</b></label>
+          <br>
+          <label for="helado">Helado</label>
+          <input type="radio"  name="option" id="helado" value="helado">
+
+          <br>
+          <label for="gaseosa">Gaseosa</label>
+          <input type="radio"  name="option" id="gaseosa" value="gaseosa">
+
+          <br>
+          <label for="flan">Flan</label>
+          <input type="radio"   name="option" id="flan" value="flan">
+
+          <br><br><br>
+
+          <!-- TEXTAREA -->
+            <label><b>Solicitudes Especiales</b></label>
+            <br><br>
+            <textarea
+            id="solicitud-especial"
+            name="solicitud-especial"
+            rows="7"
+            cols="50" 
+            placeholder="Escriba aqui su solicitud especial"
+            ></textarea>
+            <br>
+            <input type="submit" value="Ir a la pagina de pago">
+        </form>
+    </section>
+  </main>
+  <br>
+  <footer>
+    <p>Hecho con amor por luciano</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
